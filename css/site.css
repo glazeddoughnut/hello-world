@@ -143,3 +143,62 @@ button:focus-visible {
 [hidden] {
     display: none !important;
 }
+
+/* Project grids */
+
+.page-header {
+    margin-bottom: 32px;
+}
+
+.project-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+}
+
+.project-card {
+    display: block;
+    padding: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--accent);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    text-decoration: none;
+    color: var(--text);
+    transition: transform 0.15s, box-shadow 0.15s,
+                border-color 0.15s;
+}
+
+.project-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    box-shadow: 0 8px 24px rgb(0 0 0 / 8%);
+}
+
+.project-title {
+    margin: 0 0 8px;
+    font-size: 1.15rem;
+    color: var(--accent);
+}
+
+.project-url {
+    margin-bottom: 12px;
+    font-size: 0.8rem;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+
+.project-description {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--muted);
+}
+
+.site-footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
