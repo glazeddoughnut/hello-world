@@ -202,3 +202,108 @@ button:focus-visible {
     font-size: 0.85rem;
     color: var(--muted);
 }
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: var(--accent);
+    color: #fff;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: var(--accent-hover, var(--accent));
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Application navigation */
+
+.app-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin-bottom: 24px;
+}
+
+.app-nav a {
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.app-nav a:hover {
+    text-decoration: underline;
+}
+
+.app-nav a[aria-current="page"] {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+/* Tables */
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+}
+
+.table th,
+.table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+}
+
+.table th {
+    background: var(--accent-soft);
+    font-weight: 650;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+/* Status messages */
+
+.callout {
+    padding: 16px 20px;
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+}
+
+.error {
+    padding: 16px;
+    color: #991b1b;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 10px;
+}
+
+.positive {
+    color: #047857;
+}
+
+.negative {
+    color: #dc2626;
+}
+
+.muted {
+    color: var(--muted);
+}
