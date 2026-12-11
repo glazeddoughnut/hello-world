@@ -1,0 +1,32 @@
+:root {
+    --background: #f5f7fb;
+    --surface: #ffffff;
+    --text: #253147;
+    --muted: #647087;
+    --border: #e2e8f0;
+    --accent: #315b8c;
+    --accent-soft: #edf4fd;
+
+    --radius: 16px;
+    --shadow: 0 4px 16px rgb(0 0 0 / 5%);
+
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+[data-theme="erin"] {
+    --accent: #b45309;
+    --accent-hover: #92400e;
+    --accent-soft: #fff0e2;
+}
+
+[data-theme="penny"] {
+    --accent: #2563a6;
+    --accent-hover: #1d4f85;
+    --accent-soft: #eaf2fc;
+}
+
+[data-theme="claire"] {
+    --accent: #287a4b;
+    --accent-hover: #1c5c37;
+    --accent-soft: #e8f5eb;
+}
